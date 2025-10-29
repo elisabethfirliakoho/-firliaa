@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: arial, sans-serif;
+        background-color: rgb(255, 255, 255);
+    }
+    header {
+        background-color: rgb(69, 39, 108);
+        color: rgb(254, 239, 220);
+        padding: 10px 0;
+        text-align: center;
+    }
+    nav {
+        background-color: beige;
+        overflow: hidden;
+    }
+    nav a {
+        float: left;
+        display: block;
+        color: rgb(0, 0, 0);
+        text-align: center;
+        padding: 14px 20px;
+        text-decoration: none;
+    }
+    nav a:hover {
+        background-color: rgba(108, 11, 219, 0.979);
+        color: rgb(254, 239, 220);
+    }
+    .container{
+        display:flex;
+        margin:20px;
+        background:white
+    }
+    .content{
+        flex:3;
+        padding:20px;
+        background:white
+    }
+    .sidebar{
+        width:250px;
+        padding:20px;
+        background:rgb(254, 239, 220);
+        height: 185vh;
+        top:0;transform:scale(1);
+        transition:transform .25s ease,box-shadow .25s ease
+    }
+    .sidebar:hover{
+        transform:scale(1.03);
+        box-shadow:0 0 18px rgba(0,0,0,.25);
+        z-index:999
+    }
+    
+    
+    footer {
+        background-color: rgb(114, 13, 209);
+        color: rgb(254, 239, 220);
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        
+    }
+    table, th, td {
+        border: 1px solid black;
+        
+    }
+    th, td {
+        padding: 8px;
+        text-align: left;
+        
+    }
+    th {
+        background-color: rgb(254, 239, 220);
+    }
+    form {
+        margin-top: 20px;
+        background-color: rgb(254, 239, 220);
+    }
+    form label {
+        display: block;
+        margin: 8px 0 3px;
+    }
+    form input, form select {
+        width: 100%;
+        padding: 6px;
+        margin-bottom: 10px;
+    }
+    form button {
+        background-color: rgb(122, 5, 218);
+        color: white;
+        padding: 8px 15px;
+        border: none;
+        cursor: pointer;
+    }
+    form button:hover {
+        background-color: rgb(87, 6, 216);
+    }
+    .container img{
+        width:100%;
+        display:block;
+        margin:0 auto 20px auto
+    }
+</style>
+
+</head>
+<body>
+    <header>
+        <h1>KELAS WEB DESIGN</h1>
+        <p>Memuat gabungan antara HTML dan CSS</p>
+    </header>
+
+<nav>
+    <ul>
+        <a href="index.html">Home</a>
+        <a href="tentang.html">About</a>
+        <a href="kontak.html">Contact</a>
+    </ul>
+</nav>
+
+<div class="container">
+    <div class="content">
+        <h2>Halaman Utama</h2>
+        <p>Selamat datang di website untuk belajar Web Design dimana gabungan antara HTML dan CSS</p>
+        <div class="content img">
+        <img src="unklab.jpg" alt="banner"></div>
+        <br>
+
+        
+        <h3>Tabel Data</h3>
+        <table>
+            <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>Kota</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Andi</td>
+                <td>Jakarta</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Budi</td>
+                <td>Bandung</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Wilsen</td>
+                <td>Manado</td>
+            </tr>
+        </table>
+<br>
+        
+        <h3>Formulir</h3>
+        <div class="form">
+        <fieldset>
+            <legend><b>Formulir Pendaftaran</b></legend>
+            <label>Nama Lengkap : <br></br><input type="text"></label><br></br>
+            <label>Email : <br></br><input type="text"></label><br></br>
+        
+
+            <label for="kota">Pilih Kota:<br></br></label>
+            <select id="kota" name="kota">
+                <option value="jakarta">Jakarta</option>
+                <option value="bandung">Bandung</option>
+                <option value="manado">Manado</option>
+            </select>
+<br>
+<br>
+            <label>
+                <input type="checkbox" onclick="peringatan()" required>
+                Saya setuju dengan syarat & ketentuan
+<br>
+                <script>
+                    function peringatan() {
+                        alert("Anda telah setuju dengan syarat dan ketentuan kami").innerHTML = "selamat datang di javaScript"
+                    }
+                    
+                </script>
+            </label>
+
+            <br><br>
+            <div class="button">
+                <button onclick="tampilkanalert()">kirim</button>
+                <script>
+                    function tampilkanalert() {
+                        let jawaban = confirm("apakah anda yakin ingin kirim?")
+                        if (jawaban === true ) {
+                            alert("formulir pendaftaran anda telah terkirim").textContent = "anda menekan ok"
+                        }
+                        else {
+                            alert("anda membatalkan pengiriman").textContent = "anda menekan cancel"
+                        }
+                    }
+                </script>
+            </div>
+        </fieldset>
+        </div>
+        </form>
+    </div>
+
+    
+    <div class="sidebar">
+        <h3>Tentang Website</h3>
+        <p>Website ini adalah contoh latihan HTML + CSS sederhana.</p>
+        <br>
+        <p><b>Menu Sidebar</b></p>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 My Website.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: arial, sans-serif;
+        background-color: rgb(255, 255, 255);
+    }
+    header {
+        background-color: rgba(118, 6, 209, 0.856);
+        color: rgb(254, 239, 220);
+        padding: 10px 0;
+        text-align: left;
+    }
+    nav {
+        background-color: beige;
+        overflow: hidden;
+    }
+    nav a {
+        float: left;
+        display: block;
+        color: rgb(0, 0, 0);
+        text-align: center;
+        padding: 14px 20px;
+        text-decoration: none;
+    }
+    nav a:hover {
+        background-color: rgb(72, 7, 252);
+        color: rgb(254, 239, 220);
+    }
+    .container{
+        display:flex;
+        margin:20px;
+        background:white
+    }
+    .content{
+        flex:3;
+        padding:20px;
+        background:white
+    }
+    footer {
+        background-color: rgb(134, 19, 211);
+        color: rgb(254, 239, 220);
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+
+    }
+    fieldset {
+        width: 500px;
+        height: 350px;
+        margin: 100px auto;
+        padding: 20px;
+        border: 5px solid rgb(134, 5, 219);
+        border-radius: 5px;
+        background-color: rgb(254, 239, 220);
+        text-align: left;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+    </header>
+    <nav>
+        <ul>
+            <a href="index.html">Home</a>
+            <a href="tentang.html">About</a>
+            <a href="kontak.html">Contact</a>
+        </ul>
+    </nav>
+<fieldset>
+  <legend><b>Data Diri <br></b></legend><br>
+  <label>Nama  : <br> <input type="text"></label><br></br>
+  <label>Email : <br><input type="text"></label><br></br>
+  <label>Pesan : <br></label>
+  <label><textarea name="" id="" cols="35" rows="7"></textarea><br></br>
+    <button type="submit">kirim</button><br></br></label>
+</fieldset>
+    <footer>
+        <p>&copy; 2025 My Website.</p>
+    </footer>
+</body>
+</html>
